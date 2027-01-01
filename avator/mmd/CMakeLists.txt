@@ -26,7 +26,7 @@ operit_prepare_git_source(
     OPERIT_BULLET3_SOURCE_DIR
     OPERIT_BULLET3_BINARY_DIR
     bullet3
-    "https://github.com/bulletphysics/bullet3.git"
+    "https://github.com/StanfordVL/bullet3.git"
     "8550c384b34a8f8ce3e917ef673abeadcacbf2f8"
 )
 
