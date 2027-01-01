@@ -73,7 +73,7 @@ internal object HtmlPdfWriter {
 
     private fun renderLayers(pages: List<CharSequence>, paint: TextPaint): ByteArray {
         val bytes = ByteArrayOutputStream()
-        PdfDocument().use { layers ->
+        PdfDocument().let { layers ->
             pages.forEachIndexed { index, text ->
                 val page = layers.startPage(PdfDocument.PageInfo.Builder(width, height, index + 1).create())
                 try {
